@@ -1,0 +1,20 @@
+# ROS 2 build artifacts
+build/
+install/
+log/
+
+# Python cache
+*.pyc
+*.pyo
+__pycache__/
+
+# ROS bags
+*.db3
+*.bag
+*.bag.active
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
