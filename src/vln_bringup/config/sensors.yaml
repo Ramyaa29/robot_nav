@@ -1,0 +1,10 @@
+sensor_config:
+  ros__parameters:
+    rgb_topic: "/camera/image_raw"
+    camera_info_topic: "/camera/camera_info"
+    lidar_topic: "/scan"
+    odom_topic: "/odom"
+    depth_strategy: "rgb_lidar_fusion"   # options: "rgb_lidar_fusion" or "rgbd_override"
+    camera_frame: "camera_rgb_optical_frame"
+    lidar_frame: "base_scan"
+    map_frame: "map"

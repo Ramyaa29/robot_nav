@@ -148,6 +148,15 @@
       <origin xyz="${wheel_x_offset} ${y_reflect * wheel_y_offset} ${wheel_z_offset}" rpy="0.0 0.0 0.0"/>
       <axis xyz="0.0 1.0 0.0"/>
     </joint>
+
+    <gazebo reference="${prefix}_wheel_link">
+      <mu1>1.0</mu1>
+      <mu2>1.0</mu2>
+      <kp>100000.0</kp>
+      <kd>1.0</kd>
+      <minDepth>0.001</minDepth>
+      <maxVel>0.01</maxVel>
+    </gazebo>
   </xacro:macro>
 
   <xacro:drive_wheel prefix="left"  y_reflect="1"/>
@@ -244,6 +253,6 @@
   </joint>
 
   <!-- Step 3: Uncomment this line after creating gazebo_plugins.xacro -->
-  <!-- <xacro:include filename="$(find robot_description)/urdf/gazebo_plugins.xacro"/> -->
+  <xacro:include filename="$(find robot_description)/urdf/gazebo_plugins.xacro"/>
 
 </robot>

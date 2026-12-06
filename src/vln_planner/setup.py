@@ -24,6 +24,8 @@ setup(
     },
     entry_points={
         'console_scripts': [
+            'voice_command_node = vln_planner.voice_command_node:main',
+            'direct_motion_node = vln_planner.direct_motion_node:main',
         ],
     },
 )
